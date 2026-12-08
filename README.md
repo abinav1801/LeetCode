@@ -214,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/abinav1801/LeetCode/tree/master/0493-reverse-pairs) |
+## Database
+|  |
+| ------- |
+| [1683-invalid-tweets](https://github.com/abinav1801/LeetCode/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
