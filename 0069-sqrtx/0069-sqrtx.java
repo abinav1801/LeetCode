@@ -1,23 +1,26 @@
 class Solution {
     public int mySqrt(int n) {
-        int low = 0;
+        if (n == 0 || n == 1) return n;
+
+        int low = 1;
         int high = n / 2;
-        int ans = 0;
-        if(n == 0) return 0;
-        if(n < 4) return 1;
-        while(low <= high){
+
+        while (low <= high) {
             int middle = low + (high - low) / 2;
-            //long sqr = middle * middle;
-            if(middle == 0){
-                return 0;
-            }
-            if(middle > n / middle){
+
+            long sqr = (long) middle * middle;
+
+            if (sqr == n) {
+                return middle;
+            } 
+            else if (sqr > n) {
                 high = middle - 1;
-            } else {
-                ans = middle;
+            } 
+            else {
                 low = middle + 1;
             }
         }
-        return ans;
+
+        return high;
     }
 }
