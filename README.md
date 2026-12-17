@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/abinav1801/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/abinav1801/LeetCode/tree/master/0189-rotate-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/abinav1801/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
+| [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/abinav1801/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/abinav1801/LeetCode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/abinav1801/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/abinav1801/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/abinav1801/LeetCode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/abinav1801/LeetCode/tree/master/0867-transpose-matrix) |
+| [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/abinav1801/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abinav1801/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abinav1801/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/abinav1801/LeetCode/tree/master/0856-score-of-parentheses) |
+| [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/abinav1801/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Queue
 |  |
