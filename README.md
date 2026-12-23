@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/abinav1801/LeetCode/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/abinav1801/LeetCode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/abinav1801/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
+| [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abinav1801/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abinav1801/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/abinav1801/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/abinav1801/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/abinav1801/LeetCode/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/abinav1801/LeetCode/tree/master/0217-contains-duplicate) |
+| [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 ## Backtracking
 |  |
 | ------- |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/abinav1801/LeetCode/tree/master/0867-transpose-matrix) |
 | [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/abinav1801/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
+| [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abinav1801/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abinav1801/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Counting
@@ -271,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/abinav1801/LeetCode/tree/master/0856-score-of-parentheses) |
 | [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/abinav1801/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 ## Queue
 |  |
 | ------- |
