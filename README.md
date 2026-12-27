@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/abinav1801/LeetCode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/abinav1801/LeetCode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1386-cinema-seat-allocation](https://github.com/abinav1801/LeetCode/tree/master/1386-cinema-seat-allocation) |
+| [1441-build-an-array-with-stack-operations](https://github.com/abinav1801/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1672-richest-customer-wealth](https://github.com/abinav1801/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/abinav1801/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1854-maximum-population-year](https://github.com/abinav1801/LeetCode/tree/master/1854-maximum-population-year) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/abinav1801/LeetCode/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/abinav1801/LeetCode/tree/master/0867-transpose-matrix) |
 | [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
+| [1441-build-an-array-with-stack-operations](https://github.com/abinav1801/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/abinav1801/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/abinav1801/LeetCode/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/abinav1801/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1006-clumsy-factorial](https://github.com/abinav1801/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/abinav1801/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1441-build-an-array-with-stack-operations](https://github.com/abinav1801/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [2104-sum-of-subarray-ranges](https://github.com/abinav1801/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2751-robot-collisions](https://github.com/abinav1801/LeetCode/tree/master/2751-robot-collisions) |
 ## Queue
